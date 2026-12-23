@@ -48,3 +48,11 @@ You can replace `{env.INFOMANIAK_API_TOKEN}` with the actual auth token if you p
 ## Authenticating
 
 Refer to [the README of the libdns package](https://github.com/libdns/infomaniak) for information on how to get your infomaniak API token.
+
+## Compatibility
+| Plugin version | Caddy version    |
+| -------------- | ---------------- |
+| v1.1.0         | v2.11.9+         |
+| v1.0.2         | v2.10.0 - v2.11.8|
+| v1.0.1         | v2.8.0 - v2.9.x  |
+| v1.0.0         | v2.6.4 - v2.7.x  |
